@@ -10,8 +10,12 @@ week1 part1 20261221
 
 > Good morning. Hinchingbrooke Country Park, Sally speaking.
 I'm one of the rangers.
-Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破f) I'm teaching assistant at a local **primary** school.
+Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching assistant at a local **primary** school.
 **I've** been asked to arrange a visit to the park for two of our classes.
+> OK. What would you like to know? Well, I'm new to this area, so perhaps you could tell me something about the park first, please.
+> Of course, altogether the park covers 170 acres, that's 69 hectares.
+> There are 3 main types of habitat, wetland, grassland and woodland.
+> The woods are well-established and varied with an oak plantation and other areas of mixed species.
 
 
 
@@ -34,8 +38,16 @@ the
 
 4. ***A of B***
 
+5. ***I could come here.***
+
+6. There are apples.
+They are apples.
+
+
 ranger n.护林员
 -sist
+oak n.橡树
+species n.物种
 
 
 
@@ -61,22 +73,36 @@ ranger n.护林员
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+1.单词英
+2.单词意思
+3.句子意思（做题）
+4.段落意思
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
+\
 
 
 
