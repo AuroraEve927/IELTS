@@ -9,11 +9,12 @@ week1 part1
 6.enjoy
 Good morning. Hinchingbrooke Country Park, Sally speaking.
 I am one of the rangers.
-Oh hello. My name's John Chapman. An**d**(爆破) I am teaching in primera school.
+Oh hello. My name's John Chapman. An**d**(爆破bpdt) I am teaching in primera school.
 
 
 
 
 
-
+**Q&A**
+woul**d** **you**
 ranger n.护林员
