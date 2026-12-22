@@ -17,7 +17,7 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > There are 3 main types of habitat, wetland, grassland and woodland.
 > The woods are well-established and varied, with an oak plantation and other areas of mixed species.
 > The wetland is quite varied, too. The original farmland was dug up around 40 years ago to extract gravel.
-> Once this work is completed, the gravel pits with water, from the 2 large lakes.
+> Once this work was completed, the gravel pits (was) filled with water, forming the two large lakes.
 
 
 
@@ -48,6 +48,9 @@ They are apples.
 quiet
 quite
 
+Once 一旦 连词
+Once 分句，主句。升上去，降下来⬆→⬇
+
 
 ranger n.护林员
 -sist
@@ -55,6 +58,7 @@ oak n.橡树
 species n.物种
 dig v.挖 dug
 gravel n.沙砾；砾石；石子
+pit n. 坑 深渊
 
 
 
