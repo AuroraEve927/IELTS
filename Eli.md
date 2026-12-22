@@ -20,7 +20,8 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > Once this work was completed, the gravel pits (was) filled with water, forming the two large lakes.
 > 20261222
 > There are also several smaller ones, ponds and a stream **that** flows through the park.
-> Ok, so I suppose with these different habitats, there's with quite of wildlife.
+> Ok, so I suppose with these different habitats, there's quite a variety of wildlife.
+> there cetrainly is. A lot of different species of birds and insects, and also animals like deer and rabbits.
 
 
 
@@ -62,6 +63,9 @@ suppose 句子
 suppose with 宾语，主句
 
 With this book, I can do better.
+
+They are
+There are 模仿地读
 
 
 ranger n.护林员
