@@ -14,12 +14,13 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 **I've** been asked to arrange a visit to the park for two of our classes.
 > OK. What would you like to know? Well, I'm new to this area, so perhaps you could tell me something about the park first, please.
 > Of course, altogether the park covers 170 acres, that's 69 hectares.
-> There are 3 main types of habitat, wetland, grassland and woodland.
+> There are 3 main types of habitats, wetland, grassland and woodland.
 > The woods are well-established and varied, with an oak plantation and other areas of mixed species.
 > The wetland is quite varied, too. The original farmland was dug up around 40 years ago to extract gravel.
 > Once this work was completed, the gravel pits (was) filled with water, forming the two large lakes.
 > 20261222
 > There are also several smaller ones, ponds and a stream **that** flows through the park.
+> Ok, so I suppose with these different habitats, there's with quite of wildlife.
 
 
 
@@ -53,7 +54,14 @@ quite
 Once 一旦 连词
 Once 分句，主句。升上去，降下来⬆→⬇
 
+Tha**t** 听力单词中 最重要的单词
 I like this book **that** has many pages.
+
+I think (that) + 句子
+suppose 句子
+suppose with 宾语，主句
+
+With this book, I can do better.
 
 
 ranger n.护林员
@@ -90,7 +98,7 @@ stream n. 水流 气流
 
 
 
-1.单词英
+1.单词(的)英
 2.单词意思
 3.句子意思（做题）
 4.段落意思
