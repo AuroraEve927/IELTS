@@ -21,7 +21,9 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > 20261222
 > There are also several smaller ones, ponds and a stream **that** flows through the park.
 > Ok, so I suppose with these different habitats, there's quite a variety of wildlife.
-> there cetrainly is. A lot of different species of birds and insects, and also animals like deer and rabbits.
+> There cetrainly is. A lot of different species of birds and insects, and also animals like deer and rabbits.
+> And I understand you organize educational visits for school parties.
+> That's right. We can organize a wide range of activities, and adapt them to suit all ages.
 
 
 
@@ -77,6 +79,10 @@ gravel n.沙砾；砾石；石子
 pit n. 坑 深渊
 pond n. 小的水区域
 stream n. 水流 气流
+party n. 一群人
+adapt vi.适应 adapt to; vt.改（编）
+a wide range of
+suit n.v.适合 A suit sb
 
 
 
