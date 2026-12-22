@@ -24,6 +24,8 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > There cetrainly is. A lot of different species of birds and insects, and also animals like deer and rabbits.
 > And I understand you organize educational visits for school parties.
 > That's right. We can organize a wide range of activities, and adapt them to suit all ages.
+> Can you give me some examples of the activities?
+> Well, one focus is on science, where we help children to discover and study plants, trees and insects.
 
 
 
@@ -69,6 +71,8 @@ With this book, I can do better.
 They are
 There are 模仿地读
 
+Where/why/when/how + 完整句子（主谓宾）
+
 
 ranger n.护林员
 -sist
@@ -83,6 +87,7 @@ party n. 一群人
 adapt vi.适应 adapt to; vt.改（编）
 a wide range of
 suit n.v.适合 A suit sb
+Help sb (to) do sth
 
 
 
