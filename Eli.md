@@ -18,6 +18,8 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > The woods are well-established and varied, with an oak plantation and other areas of mixed species.
 > The wetland is quite varied, too. The original farmland was dug up around 40 years ago to extract gravel.
 > Once this work was completed, the gravel pits (was) filled with water, forming the two large lakes.
+> 20261222
+> There are also several smaller ones, ponds and a stream **that** flows through the park.
 
 
 
@@ -51,6 +53,8 @@ quite
 Once 一旦 连词
 Once 分句，主句。升上去，降下来⬆→⬇
 
+I like this book **that** has many pages.
+
 
 ranger n.护林员
 -sist
@@ -59,6 +63,8 @@ species n.物种
 dig v.挖 dug
 gravel n.沙砾；砾石；石子
 pit n. 坑 深渊
+pond n. 小的水区域
+stream n. 水流 气流
 
 
 
