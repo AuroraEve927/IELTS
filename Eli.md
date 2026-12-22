@@ -15,7 +15,8 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > OK. What would you like to know? Well, I'm new to this area, so perhaps you could tell me something about the park first, please.
 > Of course, altogether the park covers 170 acres, that's 69 hectares.
 > There are 3 main types of habitat, wetland, grassland and woodland.
-> The woods are well-established and varied with an oak plantation and other areas of mixed species.
+> The woods are well-established and varied, with an oak plantation and other areas of mixed species.
+> quite 2 farmland 40 years ago to extract gravel.
 
 
 
