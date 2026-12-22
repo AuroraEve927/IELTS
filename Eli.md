@@ -16,7 +16,8 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > Of course, altogether the park covers 170 acres, that's 69 hectares.
 > There are 3 main types of habitat, wetland, grassland and woodland.
 > The woods are well-established and varied, with an oak plantation and other areas of mixed species.
-> quite 2 farmland 40 years ago to extract gravel.
+> The wetland is quite varied, too. The original farmland was dug up around 40 years ago to extract gravel.
+> Once this work is completed, the gravel pits with water, from the 2 large lakes.
 
 
 
@@ -44,11 +45,16 @@ the
 6. There are apples.
 They are apples.
 
+quiet
+quite
+
 
 ranger n.护林员
 -sist
 oak n.橡树
 species n.物种
+dig v.挖 dug
+gravel n.沙砾；砾石；石子
 
 
 
@@ -78,6 +84,7 @@ species n.物种
 2.单词意思
 3.句子意思（做题）
 4.段落意思
+过
 \
 \
 \
