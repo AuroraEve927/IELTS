@@ -36,6 +36,13 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > Yes, mostly. The children find out about them, their requirements, the problems they may **cause** and how we manage **these**.
 > And another subject we cover is music: here the children experiment with natural materials to creat sounds and explore **rhythm** and **tempo**.
 
+7. confindence
+8. skills
+9. 
+10. 
+
+> And of course, all the activities are educational, too.
+> Learning outside the classroom encourages children to be creative, and to explore and discover for themselves.
 
 
 1. ***Q&A***
@@ -82,6 +89,13 @@ There are 模仿地读
 Where/why/when/how + 完整句子（主谓宾）
 
 How 完整句子;  How adj./adv./ 主谓
+
+Doing
+1. be doing 进行时
+2. doing 动名词
+3. doing 非谓语动词
+4. doing 形容词 形容名词
+doing sth./adv. 谓语
 
 
 ranger n.护林员
