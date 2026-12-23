@@ -30,6 +30,10 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > They also collect and analyse data about the things they see.
 > Another focus is on geography.
 > The park is a great environment to learn and practice reading a map and using a compass to **navigate** around the park.
+> Do you do anything connected with history?
+> Yes, we do. For instance, the children can explore **how the use of the land has changed** over time.
+> Then there's leisure and tourism. That focuses on your visitors, I would imagine.
+> Yes, mostly. The children find out about them, their requirements, the problems they may **cause** and how we manage **these**.
 
 
 
@@ -77,6 +81,8 @@ There are 模仿地读
 
 Where/why/when/how + 完整句子（主谓宾）
 
+How 完整句子;  How adj./adv./ 主谓
+
 
 ranger n.护林员
 -sist
@@ -92,6 +98,7 @@ adapt vi.适应 adapt to; vt.改（编）
 a wide range of
 suit n.v.适合 A suit sb
 Help sb (to) do sth
+navigate vi.; vt. navigate this city; navigate this mountain 绕过
 
 
 
@@ -117,7 +124,7 @@ Help sb (to) do sth
 
 
 
-1.单词(的)英
+1.单词(的)英  每一个音，都很重要
 2.单词意思
 3.句子意思（做题）
 4.段落意思
