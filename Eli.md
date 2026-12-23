@@ -1,6 +1,9 @@
 # IELTS Dictation
 ~~错误~~ **正确**
-## week1 part1 20261221
+## week1 part1 
+
+*20261221*
+
 1. 69
 2. stream
 3. **data**
@@ -8,45 +11,77 @@
 5. visitors
 6. **sounds**
 
-> Good morning. Hinchingbrooke Country Park, Sally speaking.
+Good morning. Hinchingbrooke Country Park, Sally speaking.
+
 I'm one of the rangers.
+
 Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching assistant at a local **primary** school.
+
 **I've** been asked to arrange a visit to the park for two of our classes.
-> OK. What would you like to know? Well, I'm new to this area, so perhaps you could tell me something about the park first, please.
-> Of course, altogether the park covers 170 acres, that's 69 hectares.
-> There are 3 main types of habitats, wetland, grassland and woodland.
-> The woods are well-established and varied, with an oak plantation and other areas of mixed species.
-> The wetland is quite varied, too. The original farmland was dug up around 40 years ago to extract gravel.
-> Once this work was completed, the gravel pits (was) filled with water, forming the two large lakes.
-> 20261222
-> There are also several smaller ones, ponds and a stream **that** flows through the park.
-> Ok, so I suppose with these different habitats, there's quite a variety of wildlife.
-> There cetrainly is. A lot of different species of birds and insects, and also animals like deer and rabbits.
-> And I understand you organize educational visits for school parties.
-> That's right. We can organize a wide range of activities, and adapt them to suit all ages.
-> Can you give me some examples of the activities?
-> Well, one focus is on science, where we help children to discover and study plants, trees and insects.
-> 20261223
-> They also collect and analyse data about the things they see.
-> Another focus is on geography.
-> The park is a great environment to learn and practice reading a map and using a compass to **navigate** around the park.
-> Do you do anything connected with history?
-> Yes, we do. For instance, the children can explore **how the use of the land has changed** over time.
-> Then there's leisure and tourism. That focuses on your visitors, I would imagine.
-> Yes, mostly. The children find out about them, their requirements, the problems they may **cause** and how we manage **these**.
-> And another subject we cover is music: here the children experiment with natural materials to creat sounds and explore **rhythm** and **tempo**.
+
+OK. What would you like to know? Well, I'm new to this area, so perhaps you could tell me something about the park first, please.
+
+Of course, altogether the park covers 170 acres, that's 69 hectares.
+
+There are 3 main types of habitats, wetland, grassland and woodland.
+
+The woods are well-established and varied, with an oak plantation and other areas of mixed species.
+
+The wetland is quite varied, too. The original farmland was dug up around 40 years ago to extract gravel.
+
+Once this work was completed, the gravel pits (was) filled with water, forming the two large lakes.
+
+*20261222*
+
+There are also several smaller ones, ponds and a stream **that** flows through the park.
+
+Ok, so I suppose with these different habitats, there's quite a variety of wildlife.
+
+There cetrainly is. A lot of different species of birds and insects, and also animals like deer and rabbits.
+
+And I understand you organize educational visits for school parties.
+
+That's right. We can organize a wide range of activities, and adapt them to suit all ages.
+
+Can you give me some examples of the activities?
+
+Well, one focus is on science, where we help children to discover and study plants, trees and insects.
+
+*20261223*
+
+They also collect and analyse data about the things they see.
+
+Another focus is on geography.
+
+The park is a great environment to learn and practice reading a map and using a compass to **navigate** around the park.
+
+Do you do anything connected with history?
+Yes, we do. For instance, the children can explore **how the use of the land has changed** over time.
+
+Then there's leisure and tourism. That focuses on your visitors, I would imagine.
+
+Yes, mostly. The children find out about them, their requirements, the problems they may **cause** and how we manage **these**.
+
+And another subject we cover is music: here the children experiment with natural materials to creat sounds and explore **rhythm** and **tempo**.
+
 
 7. **freedom**
 8. skills
 9. 
 10. 
 
-> And of course, all the activities are educational, too.
-> Learning outside the classroom encourages children to be creative, and to explore and discover for themselves.
-> I would imagine they get a sense of freedom that **might *not* be a normal part of their lives**.
-> That's right. And very often the children discover that they can do things **they didn't know they *could* do**, and they develop new skills.
-> This gives them **greater** **self-confidence**. It sounds great. **So, what about the practical side of it?**
-> **How much does it cost for a full-day visit?**  一整天句子花费 10 dollars a full-day visit costs me 10 dollars.
+And of course, all the activities are educational, too.
+
+Learning outside the classroom encourages children to be creative, and to explore and discover for themselves.
+
+I would imagine they get a sense of freedom that **might *not* be a normal part of their lives**.
+
+That's right. And very often the children discover that they can do things **they didn't know they *could* do**, and they develop new skills.
+
+This gives them **greater** **self-confidence**. It sounds great. **So, what about the practical side of it?**
+
+**How much does it cost for a full-day visit?**  一整天句子花费 10 dollars a full-day visit costs me 10 dollars.
+
 
 
 1. ***Q&A***
