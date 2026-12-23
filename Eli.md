@@ -3,7 +3,7 @@
 week1 part1 20261221
 1. 69
 2. stream
-3.
+3. **data**
 4. map
 5.
 6. enjoy
@@ -26,6 +26,10 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > That's right. We can organize a wide range of activities, and adapt them to suit all ages.
 > Can you give me some examples of the activities?
 > Well, one focus is on science, where we help children to discover and study plants, trees and insects.
+> 20261223
+> They also collect and analyse data about the things they see.
+> Another focus is on geography.
+> The park is a great environment to learn and practice reading a map and using a compass to **navigate** around the park.
 
 
 
