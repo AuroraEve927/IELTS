@@ -5,8 +5,8 @@ week1 part1 20261221
 2. stream
 3. **data**
 4. map
-5.
-6. enjoy
+5. visitors
+6. **sounds**
 
 > Good morning. Hinchingbrooke Country Park, Sally speaking.
 I'm one of the rangers.
@@ -34,7 +34,7 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > Yes, we do. For instance, the children can explore **how the use of the land has changed** over time.
 > Then there's leisure and tourism. That focuses on your visitors, I would imagine.
 > Yes, mostly. The children find out about them, their requirements, the problems they may **cause** and how we manage **these**.
-
+> And another subject we cover is music: here the children experiment with natural materials to creat sounds and explore **rhythm** and **tempo**.
 
 
 
@@ -99,6 +99,7 @@ a wide range of
 suit n.v.适合 A suit sb
 Help sb (to) do sth
 navigate vi.; vt. navigate this city; navigate this mountain 绕过
+tempo n. 速度，拍子，节奏
 
 
 
