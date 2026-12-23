@@ -36,13 +36,14 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > Yes, mostly. The children find out about them, their requirements, the problems they may **cause** and how we manage **these**.
 > And another subject we cover is music: here the children experiment with natural materials to creat sounds and explore **rhythm** and **tempo**.
 
-7. confindence
+7. **freedom**
 8. skills
 9. 
 10. 
 
 > And of course, all the activities are educational, too.
 > Learning outside the classroom encourages children to be creative, and to explore and discover for themselves.
+> I would imagine they get a sense of freedom that **might not be a normal part of their lives**.
 
 
 1. ***Q&A***
