@@ -45,7 +45,8 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 > Learning outside the classroom encourages children to be creative, and to explore and discover for themselves.
 > I would imagine they get a sense of freedom that **might *not* be a normal part of their lives**.
 > That's right. And very often the children discover that they can do things **they didn't know they *could* do**, and they develop new skills.
-> This gives them **greater** **self-confidence**. It sounds great. So, what about the practical side of it?
+> This gives them **greater** **self-confidence**. It sounds great. **So, what about the practical side of it?**
+> **How much does it cost for a full-day visit?**  一整天句子花费 10 dollars a full-day visit costs me 10 dollars.
 
 
 1. ***Q&A***
