@@ -1,6 +1,6 @@
 # IELTS Dictation
 ~~错误~~ **正确**
-week1 part1 20261221
+## week1 part1 20261221
 1. 69
 2. stream
 3. **data**
@@ -116,7 +116,8 @@ Help sb (to) do sth
 navigate vi.; vt. navigate this city; navigate this mountain 绕过
 tempo n. 速度，拍子，节奏
 
-
+---
+## week1 part2
 
 
 
