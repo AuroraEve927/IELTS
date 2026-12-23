@@ -43,7 +43,9 @@ Oh hello. My name's John Chapman. An**d**(爆破bpdt半爆破fk) I'm teaching as
 
 > And of course, all the activities are educational, too.
 > Learning outside the classroom encourages children to be creative, and to explore and discover for themselves.
-> I would imagine they get a sense of freedom that **might not be a normal part of their lives**.
+> I would imagine they get a sense of freedom that **might *not* be a normal part of their lives**.
+> That's right. And very often the children discover that they can do things **they didn't know they *could* do**, and they develop new skills.
+> This gives them **greater** **self-confidence**. It sounds great. So, what about the practical side of it?
 
 
 1. ***Q&A***
@@ -115,6 +117,7 @@ suit n.v.适合 A suit sb
 Help sb (to) do sth
 navigate vi.; vt. navigate this city; navigate this mountain 绕过
 tempo n. 速度，拍子，节奏
+practice v.实践  practical adj.实际的
 
 ---
 ## week1 part2
