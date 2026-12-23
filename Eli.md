@@ -80,7 +80,7 @@ That's right. And very often the children discover that they can do things **the
 
 This gives them **greater** **self-confidence**. It sounds great. **So, what about the practical side of it?**
 
-**How much does it cost for a full-day visit?**  一整天句子花费 10 dollars a full-day visit costs me 10 dollars. It costs me 10 dollars for a full day visit. How much does a full-day visit cost you?
+**How much does it cost for a full-day visit?**
 
 
 
@@ -135,6 +135,8 @@ Doing
 3. doing 非谓语动词
 4. doing 形容词 形容名词
 doing sth./adv. 谓语
+
+一整天句子花费 10 dollars a full-day visit costs me 10 dollars. It costs me 10 dollars for a full day visit. How much does a full-day visit cost you?
 
 
 ranger n.护林员
