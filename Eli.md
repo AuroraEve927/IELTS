@@ -93,7 +93,7 @@ This gives them **greater** **self-confidence**. It sounds great. **So, what abo
 > 素材1分钟以后开始
 > Japan's latest census has recorded the steepest decline in population since records began.
 > The number has fallen by more than 3 million in 5 years to 123 million.
-> 
+> Japan has long had one of the world's **lowest** birth rates and a rapidly aging population.
 
 
 
