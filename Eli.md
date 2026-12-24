@@ -87,7 +87,9 @@ This gives them **greater** **self-confidence**. It sounds great. **So, what abo
 > We would expect to bring between 30 and 40 children.
 > If there are over 30, it costs 4 **./pounds** 95 for each child who attends **on the day**.
 > We invoice you afterwards, so you don't pay for children who can't come beacuse of sickness, for example.
-> There's no charge for leaders and other adults, as many as you want to bring.
+> There's no charge for leaders and other adults. As many as you want to bring.
+> That sounds very fair. Well, thanks for all the information.
+> I'll need to discuss **it** with my **colleagues**, and I hope to get back to you soon to make a booking.
 
 
 
@@ -147,6 +149,8 @@ doing sth./adv. 谓语
 
 If 分句，主句⬆→⬇
 
+Do it; Play it; Take it; Make it; Put it
+
 ranger n.护林员
 -sist
 oak n.橡树
@@ -167,6 +171,8 @@ practice v.实践  practical adj.实际的
 invoice n.收据 发票 v.出账单  bill n.账单
 商品 cost; 商家 charge; 消费者 spend
 charge v.n. 充电 冲刺 收费
+fair n.集市 集会 adj.公平的
+book v.预约，预订  booking.com
 
 ---
 ## week1 part2
