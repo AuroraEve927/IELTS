@@ -90,6 +90,10 @@ This gives them **greater** **self-confidence**. It sounds great. **So, what abo
 > There's no charge for leaders and other adults. As many as you want to bring.
 > That sounds very fair. Well, thanks for all the information.
 > I'll need to discuss **it** with my **colleagues**, and I hope to get back to you soon to make a booking.
+> 素材1分钟以后开始
+> Japan's latest census has recorded the steepest decline in population since records began.
+> The number has fallen by more than 3 million in 5 years to 123 million.
+> 
 
 
 
@@ -173,6 +177,10 @@ invoice n.收据 发票 v.出账单  bill n.账单
 charge v.n. 充电 冲刺 收费
 fair n.集市 集会 adj.公平的
 book v.预约，预订  booking.com
+census n.人口调查
+steep ajd.陡的；陡峭的
+record
+10 thousands 万；100 million 亿
 
 ---
 ## week1 part2
