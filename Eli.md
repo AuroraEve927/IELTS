@@ -195,7 +195,9 @@ book v.预约，预订  booking.com
 
 
 
-
+套路
+What do you think of this world cup?
+If I ask me to say three things about this world cup, I would say first my friends watch it everyday. I use internet to watch some videos of it.
 
 
 
