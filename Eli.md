@@ -67,8 +67,8 @@ And another subject we cover is music: here the children experiment with natural
 
 7. **freedom**
 8. skills
-9. 
-10. 
+9. **4.95**
+10. **leaders**
 
 And of course, all the activities are educational, too.
 
@@ -81,6 +81,13 @@ That's right. And very often the children discover that they can do things **the
 This gives them **greater** **self-confidence**. It sounds great. **So, what about the practical side of it?**
 
 **How much does it cost for a full-day visit?**
+
+*20261224*
+
+> We would expect to bring between 30 and 40 children.
+> If there are over 30, it costs 4 **./pounds** 95 for each child who attends **on the day**.
+> We invoice you afterwards, so you don't pay for children who can't come beacuse of sickness, for example.
+> There's no charge for leaders and other adults, as many as you want to bring.
 
 
 
@@ -138,6 +145,7 @@ doing sth./adv. 谓语
 
 一整天句子花费 10 dollars a full-day visit costs me 10 dollars. It costs me 10 dollars for a full day visit. How much does a full-day visit cost you?
 
+If 分句，主句⬆→⬇
 
 ranger n.护林员
 -sist
@@ -156,6 +164,9 @@ Help sb (to) do sth
 navigate vi.; vt. navigate this city; navigate this mountain 绕过
 tempo n. 速度，拍子，节奏
 practice v.实践  practical adj.实际的
+invoice n.收据 发票 v.出账单  bill n.账单
+商品 cost; 商家 charge; 消费者 spend
+charge v.n. 充电 冲刺 收费
 
 ---
 ## week1 part2
