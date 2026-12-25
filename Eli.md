@@ -101,6 +101,9 @@ This gives them **greater** **self-confidence**. It sounds great. **So, what abo
 > Research suggests exposure to nature can reduce time on wards.
 > Jim Reid reports.
 > This rooftop ward was built on the 5th floor of King's College Hospital, **above** one of the largest intensive care units in the UK.
+> The garden has enough space for 6 patients who can be brought up in a lift and connected to power and oxygen supplies housed in waterproof boxes next to  each bed.
+> Doctors in King's College Hospital sunlight and automately recovery times.
+> 
 
 
 
@@ -166,6 +169,8 @@ Do it; Play it; Take it; Make it; Put it
 
 主语 定语⬆ 谓语⬇ 宾语; My books in school are useful.
 
+favorite 最高级 强调
+
 ranger n.护林员
 -sist
 oak n.橡树
@@ -195,6 +200,7 @@ record
 ICU  intensive care unit; intense adj.强度大; intensive adj.集中在一起的
 Expose A to B  v.; Exposure to sth  adj.
 ward n.病房
+-proof 防...
 
 ---
 ## week1 part2
