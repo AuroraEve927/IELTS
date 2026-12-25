@@ -95,6 +95,13 @@ This gives them **greater** **self-confidence**. It sounds great. **So, what abo
 > The number has fallen by more than 3 million in 5 years to 123 million.
 > Japan has long had one of the world's **lowest** birth rates and a rapidly aging population.
 
+*20261225*
+
+> **Britain's first hospital roof garden, designed for intensive care patients, is opening today as part of a study into improving recovery times.**
+> Research suggests exposure to nature can reduce time on wards.
+> Jim Reid reports.
+> This rooftop ward was built on the 5th floor of King's College Hospital, **above** one of the largest intensive care units in the UK.
+
 
 
 1. ***Q&A***
@@ -155,6 +162,10 @@ If 分句，主句⬆→⬇
 
 Do it; Play it; Take it; Make it; Put it
 
+升调⬆定语：形容词、定语从句、介词短语、非谓语动词、同位语、同位语从句、to do
+
+主语 定语⬆ 谓语⬇ 宾语; My books in school are useful.
+
 ranger n.护林员
 -sist
 oak n.橡树
@@ -181,6 +192,9 @@ census n.人口调查
 steep ajd.陡的；陡峭的
 record
 10 thousands 万；100 million 亿
+ICU  intensive care unit; intense adj.强度大; intensive adj.集中在一起的
+Expose A to B  v.; Exposure to sth  adj.
+ward n.病房
 
 ---
 ## week1 part2
