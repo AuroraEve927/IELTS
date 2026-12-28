@@ -210,7 +210,7 @@ ward n.病房
 20261228
 
 11. B
-12. C
+12. ****
 13. B
 14. C
 15. C
@@ -219,7 +219,9 @@ ward n.病房
 > Since the twinning link between our two towns, Stanthorpe here in England and Malatte in France, was **established**, the relationship between the towns has gone from strength to strength.
 > Last month, 25 members of the association from Stanthorpe **spent** a weekend in Malatte.
 > Our hosts had **arranged** a great **programme****program**. We learned how cheese is produced in the **region** and had the chance to taste the products.
-> The theme park trip had to be cancelled, but we all had a great time on the final boat trip down the river, it is the real highlight.
+> The theme park trip had to be cancelled, but we all had a great time on the final boat trip down the river, that was the real highlight.
+> This is a special year for the Association because it is 25th years since we were founded.
+> **In Malatte**, they are planning to mark this by building a footbridge in the municipal park.
 
 
 
@@ -228,6 +230,8 @@ go from strength to strength 越来越强
 host n.宿主 东道主 主持人 主机
 How 完整句子  How adj.adv. 主谓；How to do
 bow v.鞠躬 n.弓； bowl n.碗； boat；bowel n.肠
+后置 大概率作状语 修饰动词 By doing sth; Without doing sth; Using sth
+municipal adj. 市政的；地方政府的
 
 
 
