@@ -216,12 +216,13 @@ ward n.病房
 15. C
 
 > It's great to see so many members of the Twinning Association here tonight.
+> Since the twinning link between our two towns, Stanthorpe here in England and Malatte in France, was **established**, the relationship between the towns has gone from strength and strength.
 
 
 
 
 
-
+Since 连词+句子；介词+名词；因为 自从；Since 分句，主句 ⬆→⬇
 
 
 
