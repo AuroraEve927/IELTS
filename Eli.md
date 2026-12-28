@@ -207,7 +207,15 @@ ward n.病房
 
 ---
 ## week1 part2
+20261228
 
+11. B
+12. C
+13. B
+14. C
+15. C
+
+> It's great to see so many members of the Twinning Association here tonight.
 
 
 
