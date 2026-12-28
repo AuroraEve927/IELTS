@@ -218,13 +218,16 @@ ward n.病房
 > It's great to see so many members of the Twinning Association here tonight.
 > Since the twinning link between our two towns, Stanthorpe here in England and Malatte in France, was **established**, the relationship between the towns has gone from strength to strength.
 > Last month, 25 members of the association from Stanthorpe **spent** a weekend in Malatte.
-
-
+> Our hosts had **arranged** a great **programme****program**. We learned how cheese is produced in the **region** and had the chance to taste the products.
+> The theme park trip had to be cancelled, but we all had a great time on the final boat trip down the river, it is the real highlight.
 
 
 
 Since 连词+句子；介词+名词；因为 自从；Since 分句，主句 ⬆→⬇
 go from strength to strength 越来越强
+host n.宿主 东道主 主持人 主机
+How 完整句子  How adj.adv. 主谓；How to do
+bow v.鞠躬 n.弓； bowl n.碗； boat；bowel n.肠
 
 
 
