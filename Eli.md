@@ -238,6 +238,8 @@ ward n.病房
 > You may not all be familer with it, so here is a map to help you. You can see the car park **at** the **bottom** of the map.
 > There is an excellent farm **shop in** the grounds where our visitors can buy local produce.
 > It's in the Old stables, which is the first building you come to. **They're** built round a courtyard, and **the shop is in** the far corner on the left.
+> There is also a small cafe on the right as you go in. I know **that** one **or** two of our vistors may not be **all** that mobile.
+> The main **entrance** to the house has a lot of steps so you might want to use the disabled entry.
 
 
 
