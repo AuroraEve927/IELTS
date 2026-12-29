@@ -222,6 +222,7 @@ ward n.病房
 > The theme park trip had to be cancelled, but we all had a great time on the final boat trip down the river, that was the real highlight.
 > This is a special year for the Association because it is 25th years since we were founded.
 > **In Malatte**, they are planning to mark this by building a footbridge in the municipal park.
+> We've been discussing what to do here and **we've** decided to plant a popular tree in the museum gradens.
 
 
 
@@ -232,6 +233,7 @@ How 完整句子  How adj.adv. 主谓；How to do
 bow v.鞠躬 n.弓； bowl n.碗； boat；bowel n.肠
 后置 大概率作状语 修饰动词 By doing sth; Without doing sth; Using sth
 municipal adj. 市政的；地方政府的
+been being
 
 
 
