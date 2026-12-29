@@ -227,6 +227,18 @@ ward n.病房
 > We considered buying a garden seat to put there, but the authorities **weren't** happy with that idea.
 > In terms of fundraising to support our activities, we have done very well. Our pancake evening was well attended and made record profits.
 > And everyone enjoyed the **demonstration** of **French** cookery, which was nearly **as** successful.
+> 
+
+
+16. G
+17. E
+18. 
+
+> Now on Sunday, we'll be taking our visitors to Farley House.
+> You may not all be familer with it, so here is a map to help you. You can see the car park **at** the **bottom** of the map.
+> There is an excellent farm **shop in** the grounds where our visitors can buy local produce.
+> It's in the Old stables, which is the first building you come to. **They're** built round a courtyard, and **the shop is in** the far corner on the left.
+
 
 
 
@@ -245,7 +257,13 @@ record
 ...as...as...; You are as smart as him.
 You play games well as if you are happy as if you are sad. You are happy as in school as in hospital. You are happy as in school as when you are playing soccer.
 Be + n./adj./介词短语/Doing/done
-
+at the bottom of 底部
+grounds n.院子
+Where + 完整句子
+produce v.生产 n.农产品; product n.产品 productivity n.生产率 productive adj.生产力很高的 production n.生产
+stable n.马厩 adj.稳定的 稳固的 牢固的
+around/round(介词)  介词 绕着
+courtyard n.庭院 court n.球场 法庭
 
 
 
