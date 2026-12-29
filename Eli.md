@@ -231,7 +231,7 @@ ward n.病房
 
 
 16. G
-17. E
+17. **C**
 18. 
 
 > Now on Sunday, we'll be taking our visitors to Farley House.
@@ -240,6 +240,8 @@ ward n.病房
 > It's in the Old stables, which is the first building you come to. **They're** built round a courtyard, and **the shop is in** the far corner on the left.
 > There is also a small cafe on the right as you go in. I know **that** one **or** two of our vistors may not be **all** that mobile.
 > The main **entrance** to the house has a lot of steps so you might want to use the disabled entry.
+> This is on the far side of the house from the car park.
+> Children will probably be most interested in the **adventure** playground.
 
 
 
