@@ -226,6 +226,7 @@ ward n.病房
 > We've **been discussing** what to do here and **we've** decided to plant a poplar tree in the museum gradens.
 > We considered buying a garden seat to put there, but the authorities **weren't** happy with that idea.
 > In terms of fundraising to support our activities, we have done very well. Our pancake evening was well attended and made record profits.
+> And everyone enjoyed the **demonstration** of **French** cookery, which was nearly **as** successful.
 
 
 
@@ -241,7 +242,9 @@ Poplar n.杨，杨树
 consider doing
 pancake n.煎饼
 record
-
+...as...as...; You are as smart as him.
+You play games well as if you are happy as if you are sad. You are happy as in school as in hospital. You are happy as in school as when you are playing soccer.
+Be + n./adj./介词短语/Doing/done
 
 
 
