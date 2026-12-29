@@ -232,7 +232,8 @@ ward n.病房
 
 16. G
 17. **C**
-18. 
+18. **B**
+19. **D**
 
 > Now on Sunday, we'll be taking our visitors to Farley House.
 > You may not all be familer with it, so here is a map to help you. You can see the car park **at** the **bottom** of the map.
@@ -242,6 +243,10 @@ ward n.病房
 > The main **entrance** to the house has a lot of steps so you might want to use the disabled entry.
 > This is on the far side of the house from the car park.
 > Children will probably be most interested in the **adventure** playground.
+> That's at the northern **end** of the larger lake, **in a bend on the path that leads to the lake**.
+> There's lots for children to do there.
+> There are a number of lovely gardens near the house. The **kitchen** gardens are **rectangular** and **surrounded** by a wall.
+> They are to the north-east of the house quite near the smaller lake.
 
 
 
@@ -268,6 +273,10 @@ produce v.生产 n.农产品; product n.产品 productivity n.生产率 producti
 stable n.马厩 adj.稳定的 稳固的 牢固的
 around/round(介词)  介词 绕着
 courtyard n.庭院 court n.球场 法庭
+bend v.弯下 n.拐弯，弯道  band n.流行音乐乐队 带子
+lot n.一块地 停车场;  a lot of/lots of 量词; a lot adv.adj. You are a lot more interesting than him. That's a lot.;  lots n.
+rectangle n.长方形  rectangular adj.
+in the north在里面; on the east接壤 挨着的; to the north-east不接壤也不在里面 不挨着的
 
 
 
