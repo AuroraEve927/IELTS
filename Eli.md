@@ -247,6 +247,9 @@ ward n.病房
 > There's lots for children to do there.
 > There are a number of lovely gardens near the house. The **kitchen** gardens are **rectangular** and **surrounded** by a wall.
 > They are to the north-east of the house quite near the smaller lake.
+*20261230*
+> They are still in use and have a great collection of fruit and vegetables.
+> The Temple of the Four Winds is a bit more of a walk but it's worth it.
 
 
 
@@ -265,7 +268,7 @@ pancake n.煎饼
 record
 ...as...as...; You are as smart as him.
 You play games well as if you are happy as if you are sad. You are happy as in school as in hospital. You are happy as in school as when you are playing soccer.
-Be + n./adj./介词短语/Doing/done
+Be + n./adj./介词短语/Doing/done; I am a student; I am in school; I am smart.
 at the bottom of 底部
 grounds n.院子
 Where + 完整句子
@@ -277,6 +280,8 @@ bend v.弯下 n.拐弯，弯道  band n.流行音乐乐队 带子
 lot n.一块地 停车场;  a lot of/lots of 量词; a lot adv.adj. You are a lot more interesting than him. That's a lot.;  lots n.
 rectangle n.长方形  rectangular adj.
 in the north在里面; on the east接壤 挨着的; to the north-east不接壤也不在里面 不挨着的
+English is more of a tool, not a skill.
+Then when the path 动词； When 完整句子
 
 
 
