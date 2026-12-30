@@ -234,6 +234,7 @@ ward n.病房
 17. **C**
 18. **B**
 19. **D**
+20. **A**
 
 > Now on Sunday, we'll be taking our visitors to Farley House.
 > You may not all be familer with it, so here is a map to help you. You can see the car park **at** the **bottom** of the map.
@@ -250,6 +251,8 @@ ward n.病房
 *20261230*
 > They are still in use and have a great collection of fruit and vegetables.
 > The Temple of the Four Winds is a bit more of a walk but it's worth it.
+> Then when the path forks. Go up there with the woods on your left and the temple is right at the end.
+> There are great views over the whole area.
 
 
 
@@ -282,6 +285,7 @@ rectangle n.长方形  rectangular adj.
 in the north在里面; on the east接壤 挨着的; to the north-east不接壤也不在里面 不挨着的
 English is more of a tool, not a skill.
 Then when the path 动词； When 完整句子
+fork v.分叉n.(道路、河流等的)岔口  folks
 
 
 
