@@ -288,6 +288,26 @@ Then when the path 动词； When 完整句子
 fork v.分叉n.(道路、河流等的)岔口  folks
 
 
+*20261231*
+
+11. C
+12. A
+13. A
+14. B
+15. C
+16. B
+
+Northsea
+
+> I never really **planned** to be a lifeboat volunteer when I came to **live in** Northsea.
+> **I'd been working in** London as a website designer, but **although** that **was** interesting, I didn't like city life.
+> 
+
+
+come to 靠近，接近
+Have been doing 一直
+That if when although 引导词一个就够了
+find/make a b
 
 
 
