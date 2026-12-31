@@ -301,13 +301,15 @@ Northsea
 
 > I never really **planned** to be a lifeboat volunteer when I came to **live in** Northsea.
 > **I'd been working in** London as a website designer, but **although** that **was** interesting, I didn't like city life.
-> 
+> **I'd been** really keen on boats as a teenager, I thought if I went to live by the sea, I might be able to pursue that interest a bit more in my free time.
 
 
 come to 靠近，接近
 Have been doing 一直
 That if when although 引导词一个就够了
 find/make a b
+keen adj.喜欢...的 A **is** keen on B
+a lot more; a bit more
 
 
 
